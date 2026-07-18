@@ -1,0 +1,295 @@
+[
+  {
+    "customerId": "CUST-1001",
+    "name": "Alice Johnson",
+    "email": "alice.j@example.com",
+    "joinedDate": "2023-01-15T00:00:00Z",
+    "vip": true,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5001",
+        "purchaseDate": "2026-07-01T10:00:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 129.99,
+        "items": [
+          { "itemId": "ITEM-801", "name": "Wireless Noise-Cancelling Headphones", "price": 129.99, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1002",
+    "name": "Bob Smith",
+    "email": "bsmith88@example.com",
+    "joinedDate": "2024-03-22T00:00:00Z",
+    "vip": false,
+    "refundHistory": [
+      { "orderId": "ORD-4001", "itemId": "ITEM-802", "amount": 25.00, "date": "2024-05-10T00:00:00Z" }
+    ],
+    "orders": [
+      {
+        "orderId": "ORD-5002",
+        "purchaseDate": "2026-07-10T14:30:00Z",
+        "deliveryStatus": "In Transit",
+        "total": 45.00,
+        "items": [
+          { "itemId": "ITEM-803", "name": "Ergonomic Mouse", "price": 45.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1003",
+    "name": "Charlie Davis",
+    "email": "cdavis_tech@example.com",
+    "joinedDate": "2025-11-05T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5003",
+        "purchaseDate": "2026-06-20T09:15:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 15.00,
+        "items": [
+          { "itemId": "ITEM-804", "name": "Screen Protector - Clearance", "price": 15.00, "quantity": 1, "isFinalSale": true }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1004",
+    "name": "Diana Ross",
+    "email": "diana.r@example.com",
+    "joinedDate": "2022-08-14T00:00:00Z",
+    "vip": true,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5004",
+        "purchaseDate": "2026-07-05T11:45:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 1200.00,
+        "items": [
+          { "itemId": "ITEM-805", "name": "Ultra HD 4K Monitor", "price": 1200.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1005",
+    "name": "Evan Wright",
+    "email": "evan.wright@example.com",
+    "joinedDate": "2026-01-10T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5005",
+        "purchaseDate": "2026-01-20T08:00:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 85.50,
+        "items": [
+          { "itemId": "ITEM-806", "name": "Mechanical Keyboard", "price": 85.50, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1006",
+    "name": "Fiona Gallagher",
+    "email": "fgallagher@example.com",
+    "joinedDate": "2023-04-12T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5006",
+        "purchaseDate": "2026-07-15T16:20:00Z",
+        "deliveryStatus": "Processing",
+        "total": 35.00,
+        "items": [
+          { "itemId": "ITEM-807", "name": "USB-C Hub", "price": 35.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1007",
+    "name": "George Miller",
+    "email": "gmiller_1985@example.com",
+    "joinedDate": "2021-09-30T00:00:00Z",
+    "vip": true,
+    "refundHistory": [
+      { "orderId": "ORD-3005", "itemId": "ITEM-705", "amount": 100.00, "date": "2022-11-15T00:00:00Z" }
+    ],
+    "orders": [
+      {
+        "orderId": "ORD-5007",
+        "purchaseDate": "2026-06-25T10:10:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 299.99,
+        "items": [
+          { "itemId": "ITEM-808", "name": "Smart Watch Series 5", "price": 299.99, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1008",
+    "name": "Hannah Abbott",
+    "email": "hannah.a@example.com",
+    "joinedDate": "2025-02-18T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5008",
+        "purchaseDate": "2026-07-12T13:40:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 20.00,
+        "items": [
+          { "itemId": "ITEM-809", "name": "Phone Case", "price": 20.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1009",
+    "name": "Ian Somerhalder",
+    "email": "ian.s@example.com",
+    "joinedDate": "2024-07-22T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5009",
+        "purchaseDate": "2026-05-15T09:00:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 500.00,
+        "items": [
+          { "itemId": "ITEM-810", "name": "Gaming Chair", "price": 500.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1010",
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "joinedDate": "2026-03-10T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5010",
+        "purchaseDate": "2026-07-08T15:25:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 45.00,
+        "items": [
+          { "itemId": "ITEM-811", "name": "Wireless Charger", "price": 45.00, "quantity": 1, "isFinalSale": true }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1011",
+    "name": "Kevin Hart",
+    "email": "khart_comedy@example.com",
+    "joinedDate": "2022-12-05T00:00:00Z",
+    "vip": true,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5011",
+        "purchaseDate": "2026-07-16T10:00:00Z",
+        "deliveryStatus": "In Transit",
+        "total": 1500.00,
+        "items": [
+          { "itemId": "ITEM-812", "name": "High-End Laptop", "price": 1500.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1012",
+    "name": "Laura Palmer",
+    "email": "laura.p@example.com",
+    "joinedDate": "2025-05-14T00:00:00Z",
+    "vip": false,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5012",
+        "purchaseDate": "2026-06-30T12:00:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 65.00,
+        "items": [
+          { "itemId": "ITEM-813", "name": "Bluetooth Speaker", "price": 65.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1013",
+    "name": "Mike Wheeler",
+    "email": "mike.w@example.com",
+    "joinedDate": "2023-10-31T00:00:00Z",
+    "vip": false,
+    "refundHistory": [
+      { "orderId": "ORD-4050", "itemId": "ITEM-750", "amount": 10.00, "date": "2024-01-05T00:00:00Z" }
+    ],
+    "orders": [
+      {
+        "orderId": "ORD-5013",
+        "purchaseDate": "2026-07-02T14:15:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 120.00,
+        "items": [
+          { "itemId": "ITEM-814", "name": "External Hard Drive 2TB", "price": 120.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1014",
+    "name": "Nancy Drew",
+    "email": "nancy.drew@example.com",
+    "joinedDate": "2021-06-12T00:00:00Z",
+    "vip": true,
+    "refundHistory": [],
+    "orders": [
+      {
+        "orderId": "ORD-5014",
+        "purchaseDate": "2026-07-14T09:30:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 210.00,
+        "items": [
+          { "itemId": "ITEM-815", "name": "Smart Home Hub", "price": 210.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1015",
+    "name": "Oliver Twist",
+    "email": "oliver.t@example.com",
+    "joinedDate": "2026-06-01T00:00:00Z",
+    "vip": false,
+    "refundHistory": [
+      { "orderId": "ORD-5015", "itemId": "ITEM-816", "amount": 55.00, "date": "2026-07-10T00:00:00Z" }
+    ],
+    "orders": [
+      {
+        "orderId": "ORD-5015",
+        "purchaseDate": "2026-07-05T08:20:00Z",
+        "deliveryStatus": "Delivered",
+        "total": 55.00,
+        "items": [
+          { "itemId": "ITEM-816", "name": "Webcam 1080p", "price": 55.00, "quantity": 1, "isFinalSale": false }
+        ]
+      }
+    ]
+  }
+]
